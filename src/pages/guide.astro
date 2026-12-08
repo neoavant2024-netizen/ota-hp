@@ -52,7 +52,9 @@ const faqLd = {
             <details open={gi === 0 && i === 0}>
               <summary>{f.q}<span class="mk" aria-hidden="true">＋</span></summary>
               <div class="ans">
-                {f.a && <p>{f.a}</p>}
+                {f.a && (f.em && f.a.includes(f.em) ? (
+                  <p>{f.a.slice(0, f.a.indexOf(f.em))}<strong class="faq-em">{f.em}</strong>{f.a.slice(f.a.indexOf(f.em) + f.em.length)}</p>
+                ) : <p>{f.a}</p>)}
                 {f.list && (
                   <ol class="faq-list">
                     {f.list.map((li) => <li>{li}</li>)}

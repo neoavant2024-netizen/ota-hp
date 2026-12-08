@@ -315,7 +315,7 @@ html.anim .reveal.in{opacity:1;transform:none}
 
 /* ---------- stats ---------- */
 .stats{background:var(--ink);color:#fff;position:relative;z-index:3}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+.stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;
   padding-block:clamp(48px,7vw,84px)}
 .stat{padding:6px 26px 6px 0;position:relative}
 .stat + .stat{padding-left:34px}
@@ -608,6 +608,7 @@ table.stores td:last-child{font-family:var(--lat);white-space:nowrap;color:var(-
 .faq summary .mk{margin-left:auto;color:var(--navy);transition:transform .3s var(--ease);font-size:1.2rem}
 .faq details[open] summary .mk{transform:rotate(45deg)}
 .faq .ans{padding:0 0 24px 32px;color:var(--ink-soft);font-size:.92rem;line-height:1.9}
+.faq .ans .faq-em{color:var(--brand);font-weight:900;font-size:1.2em;padding-inline:.1em}
 
 /* simple contact form */
 .form{max-width:720px;margin-top:44px;display:flex;flex-direction:column;gap:20px}
@@ -856,6 +857,7 @@ table.stores td a:hover{color:var(--pink-deep)}
   .stat + .stat{padding-left:0}
   .stat + .stat::before{display:none}
   .stat:nth-child(even){border-left:1px solid rgba(255,255,255,.14);padding-left:26px}
+  .stat:nth-child(5){grid-column:1/-1}
   .entry,.prem-grid,.biz-cases,.areas-grid,.qa-grid{grid-template-columns:1fr}
   .prem-grid{grid-template-columns:1fr}
   .vlabel{display:none}
